@@ -16,3 +16,13 @@ apk/versions/*.apk
 docs/dl/*.apk
 *.tar
 backups/
+
+# P2 配方：安装包/脚手架/历史图档/产物不入库
+*.apk
+apk/
+dist/*.apk
+docs/downloads/*.apk
+packages/**/*.apk
+dist/apk-lunyu/
+docs/fig/_history/
+*.zip
