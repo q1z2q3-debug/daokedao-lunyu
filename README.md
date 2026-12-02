@@ -605,6 +605,7 @@ https://q1z2q3-debug.github.io/daokedao-lunyu/
 ```
 
 许可：**CC BY-NC-SA 4.0**（署名—非商业性使用—相同方式共享）。详见 `LICENSE`。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ---
 
