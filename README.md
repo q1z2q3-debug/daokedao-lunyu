@@ -589,6 +589,12 @@ python3 scripts/build_site.py      # 站点
 
 排版规矩见同系列管线 `润泽说-系列书管线/SPEC.md`：纸 #F7F4EE、墨 #25211D、赭 #994433；正文 17px／行高 1.95；单页宽 780px；封面竖排书名、右列偈语先读。
 
+### 资产／构建规程
+
+- 安装包只走 GitHub Release：仓内（`docs/dl/`、`dist/`、`apk/versions/` 等）不入库 `.apk`，页面下载直链一律指向该库 Release 资产；旧包见 Releases 归档。
+- 图片一律 WebP：站点与阅读版插图使用 `.webp`，不向仓内提交 jpg/png 大图。
+- 单文件 HTML 与 APK 内不得内嵌 base64 大图：大图走外链或资产文件，单文件包内只内嵌 SVG 与必要小图。
+
 ---
 
 ## 六、引用与许可
